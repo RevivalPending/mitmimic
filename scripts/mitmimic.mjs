@@ -167,13 +167,13 @@ Hooks.once("ready", () => {
   /* ------------------------------------------------------------------ */
 
   // Hook B: a Hit Die roll that carries our key gets one extra die, drop the lowest.
-  // The formula looks like  max(1, 1d8 + @abilities.con.mod)  ->  max(1, 2d8dl + @abilities.con.mod)
+  // The feat heals "that number" (the die result), so the whole formula becomes the dice alone:
+  //   max(1, 1d8 + @abilities.con.mod)  ->  2d8dl     (ordinary Hit Die rolls keep the Con modifier)
   Hooks.on("dnd5e.preRollHitDieV2", (config) => {
     if (!config.mitmimic?.bedsideManner) return;
-    for (const roll of config.rolls ?? []) {
-      if (!roll.parts?.[0]) continue;
-      roll.parts[0] = roll.parts[0].replace(/1(d\d+)/, "2$1dl");
-    }
+    const roll = config.rolls?.[0];
+    const die = roll?.parts?.[0]?.match(/1(d\d+)/)?.[1];
+    if (die) roll.parts[0] = `2${die}dl`;
   });
 
   // Hook A: when Blood and Bone finishes, offer each target a Hit Die.

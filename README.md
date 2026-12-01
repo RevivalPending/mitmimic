@@ -38,6 +38,7 @@ Run **Patch** again whenever you import or re-import characters. Finished charac
 - **Bedside Manner:** now adds one extra die to healing spells and drops the lowest one rolled.
 - **Bedside Manner:** now applies to the Blood and Bone feature.
 - **Blood and Bone:** now asks the target if they want to spend a Hit Die, and the roll benefits from Bedside Manner.
+- **Blood and Bone:** the heal equals the Hit Die roll, as the feat describes.
 - **Blood and Bone:** now spends one use of the character's Healer's Kit.
 - **Blood and Bone:** now links to a new Healer's Kit automatically when the character picks one up.
 

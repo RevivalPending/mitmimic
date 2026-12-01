@@ -24,6 +24,8 @@ list for anything players will notice.
 - [ ] A Healer's Kit added through the bridge relinks the same way as one dragged onto the sheet.
 - [ ] Patch on a D&D Beyond re-import, with and without a Healer's Kit.
 - [ ] A Healer's Kit with auto-destroy off at 0 uses: Blood and Bone blocks with a "no uses left" message.
+- [ ] Blood and Bone heal is the die result alone (`2d6dl`, `2d10dl`), with no Constitution modifier.
+- [ ] A normal Hit Die roll from a sheet still adds the Constitution modifier.
 - [ ] The "No Healer's Kit found" warning text appears when Patch meets a character without a kit.
 - [ ] Healing spells cast at a higher level (the extra die on a scaled formula).
 - [ ] Heal formulas that begin with something other than plain dice, such as `@mod + 2d8`.
@@ -72,3 +74,6 @@ Check that each of these works the way the rules describe, and note what needs f
   know that beforehand, so this stays as is. The target's owner sees a "no Hit Dice left" warning.
 - Characters without a Healer's Kit can still use Blood and Bone until a kit is linked (Patch lists them).
   A used-up kit that was deleted keeps blocking the activity until a new kit arrives.
+- Blood and Bone heals the Hit Die result alone (with the Bedside Manner extra die), because the feat says the
+  creature regains "that number" of Hit Points. The Constitution modifier is left out. A GM setting to add it
+  back is possible if a table reads the feat the other way.
