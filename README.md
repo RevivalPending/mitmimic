@@ -44,7 +44,7 @@ Run **Patch** again whenever you import or re-import characters. Finished charac
 
 ## Status
 
-Early release (0.0.2). The **Patch** button sets up Triage Expert for your characters.
+Early release (0.0.3). The **Patch** button sets up Triage Expert for your characters.
 
 ## Support and license
 
